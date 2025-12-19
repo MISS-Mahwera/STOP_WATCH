@@ -1,0 +1,93 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+.container {
+    background: #ddd;
+    padding: 25px;
+    width: 400px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    align-items: flex-start; 
+}
+
+/* Vertical buttons */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    margin-right: 20px;
+}
+
+.buttons button {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#start {
+    background: #dba0d9;
+    color: white;
+}
+
+#stop {
+    background: green;
+    color: white;
+}
+
+#reset {
+    background: #d9534f;
+    color: white;
+}
+
+/* Time area */
+.time-area {
+    flex: 1;
+    text-align: center;
+}
+
+#display {
+    background: #e7e3e3;
+    color: white;
+    font-size: 32px;
+    padding: 15px;
+}
+
+.labels {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5px;
+    font-size: 14px;
+}
+.time-area {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+#display {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.labels {
+  display: flex;
+  justify-content: center;
+  gap: 3rem; /* spacing between labels to match time digits */
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
